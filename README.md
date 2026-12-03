@@ -56,7 +56,7 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-<img width="783" height="342" alt="image" src="https://github.com/user-attachments/assets/25b7a8af-537c-4c2e-a308-e925486b280c" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/a7d51b1d-1b4e-466e-af41-a21a91c7d13d" />
 
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
